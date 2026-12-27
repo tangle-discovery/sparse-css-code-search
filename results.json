@@ -1,0 +1,3 @@
+{"baseline": {"n": 64, "k": 8, "d": 8, "check_weight": 8, "qubit_degree": 8, "full": true},
+ "construction": {"n": 64, "k": 8, "d": 8, "check_weight": 8, "qubit_degree": 8, "full": true}}
+
